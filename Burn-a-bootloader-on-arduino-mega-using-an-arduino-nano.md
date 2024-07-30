@@ -44,6 +44,8 @@ Burning a bootloader onto an Arduino Mega using an Arduino Nano involves setting
    - **Nano D13** to **Mega SCK (Pin 52)**
    - **Nano GND** to **Mega GND**
    - **Nano 5V** to **Mega 5V**
+   - 10µF capacitor on the **Nano** between **Nano RESET** and **Nano GND**
+
 
 3. **Burn the Bootloader:**
 
